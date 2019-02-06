@@ -13,7 +13,7 @@
 |4|Which color do you  prefer|black and brown|constraint|
 |5|Do you want the shoe to be cleaned before polishing| no|function|
 |6|Do you want the battery backup or power backup?|battery |function|
-|7|What should be the duration of the shoe polishing machine ?|10 minute|constraint|
+|7|What should be the duration of the shoe polishing machine ?|5 minute|constraint|
 |8|Do you want the machine to notify after the polishing?|yes|function|
 |9|What should be the size of the shoe?|8|constraint|
 |10|Do you want the machine to show some signals when the wax is over|Yes|objective|
@@ -41,17 +41,18 @@ Step 1:Prepare a list of Design objectives
 
 Priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
 
-|objectives|Accuracy in system|portability|user friendly|priority|
-|----------|------------------|-----------|-------------|--------|
-|Accuracy in system|------|1|1|2|
-|portability|0|-------|0|0|
-|user friendly|0|1|-------|1|
-|Priority|0|2|1|------|
+|objectives|Accuracy in system|portability|user friendly|safety|priority|
+|----------|------------------|-----------|-------------|------|--------|
+|Accuracy in system|------|0|0|0|0|
+|portability|0|-------|0|1|1|
+|user friendly|1|1|-------|0|2|
+|safety|1|1|1|------|3|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
-1. Accuracy in system
+1. safety
 1. User friendly
 1. Portable
+1. accuracy in system
 
   Based on the information gathered through interaction with client,initial survey and completing the phase 1.1 the problem definition is formulated as follows
 
