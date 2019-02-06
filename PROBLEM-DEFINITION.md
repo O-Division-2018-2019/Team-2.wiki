@@ -17,6 +17,7 @@
 |8|do you want the machine to notify after the polishing?|yes|function|
 |9|what sized shoe should we polished?|8|constraint|
 |10|is there a proper power supply at your home|it's not regular|objective|
+|11|How many shoes should get polished at a time?|1|constraint|
 
 ### obtain the information through basic survey and customer interaction and arrive at requirements 
 
