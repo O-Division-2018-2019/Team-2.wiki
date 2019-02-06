@@ -58,6 +58,21 @@ Priority among various objectives is set through a technique called Pair-wise co
 
 ### Problem definition version 1.1
 
+design an automatic shoe polishing machine that must be user friendly,portable,accurate in its work& should be safe to use.
+
+### problem definition version 1.2
+
+design an automatic shoe polishing machine that must be user friendly,portable,accurate in its work& should be safe to 
+use.the cost of machine should be machine should be polished ,wax polish should be black or brown size of the shoes to be polished be 8 in number one shoe should get polished at a time,time taken to polish one shoe should be within 5 minutes.
+
+
+### problem definition version 1.3
+
+
+design an automatic shoe polishing machine that must be user friendly,portable,accurate in its work& should be safe to 
+use.the cost of machine should be machine should be polished ,wax polish should be black or brown size of the shoes to be polished be 8 in number one shoe should get polished at a time,time taken to polish one shoe should be within 5 minutes.
+the machine should notify user after polishing shoe,it should remove dust before polishing,the machine should have battery backup or power backup.
+
 
 
 
