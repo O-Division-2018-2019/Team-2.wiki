@@ -27,5 +27,19 @@ This machine cleans the shoe but we ourselves need to rotate and place our foot.
 
 ## Have you gone through any DIY projects?
    Yes we did go through many DIY projects but hopefully not automatic but we got lot of ideas through it.
-  1. https://youtu.be/PAsr8fKXAJA
+  1. https://youtu.be/PAsr8fKXAJA 
+
+with this video we got an idea to make a rotating brush which is attached at one end of robotic arm
+
+2.https://youtu.be/_OFdCctIEkA
+   
+   This is basically fully automated machine in which the brushes are connected all the sides of brushes of the shoe
+
+3.https://youtu.be/z81hJBOYDMo
+
+This is basically a hand held machine with which we can clean the shoe surface. This is quiet similar to the above mentioned DIY project .
+
+### What all components and sub-components do you feel are needed for your project?List out each component with the details you have found out(details can include working principle ,constructions,interaction aspects)
+
+The main components are the servo and sensors,and the obvious components like arduino and motors
 
