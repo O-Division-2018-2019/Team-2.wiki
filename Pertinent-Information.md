@@ -41,5 +41,20 @@ This is basically a hand held machine with which we can clean the shoe surface. 
 
 ### What all components and sub-components do you feel are needed for your project?List out each component with the details you have found out(details can include working principle ,constructions,interaction aspects)
 
-The main components are the servo and sensors,and the obvious components like arduino and motors
+The main components are the servo and sensors,and the obvious components like arduino and motors.Automatic shoe polishing machines operate with infrared sensors and can detect presence of a shoe in the slot. When the sensor gets activated, a soft brush of high quality fiber starts rotating and polish the shoe within minutes.
 
+|Sl.no|Components and Sub-components|images|
+|-----|-----------------------------|------|
+|1|Aurdino|![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)|
+|2|Servo|![](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/5/2568_large_tower_pro_micro_servo_9g.jpg)|
+|3| Infrared sensors|![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Light_sensor.png/220px-Light_sensor.png)|
+|4|Dc motor|![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)|
+|5|Adapter|![](https://images-na.ssl-images-amazon.com/images/I/416rDsk5b2L._SX466_.jpg)|
+
+### Make sure that the information that you collect are recent enough
+|Sl.no|Components and parts|Mechanical components and working principle|Link|
+|-----|--------------------|-------------------------------------------|----|
+|1|Ardunio|ATmega328(High-Performance microchip)|https://www.arduino.cc/|
+|2|Servo|PWM (Pulse width modulation)|https://circuitdigest.com/article/servo-motor-basics|
+|3|Infrared Sensors|Infrared radiation|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
+|4|DC motor|Electro-magnetic induction|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
