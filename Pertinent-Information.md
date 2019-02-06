@@ -100,7 +100,7 @@ holding the machine in our hand and moving it over the shoe surface. this has go
 |2|Infrared sensors|1|150|
 |3|Servo motors|4|2000|
 |4|Extra-Components|-|1000|
-| |Total|          | |4080|
+| |Total|          |4080|4080|
 
 
 
