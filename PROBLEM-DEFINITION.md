@@ -11,12 +11,12 @@
 |2|What should be size of the machine?||constraint|
 |3|What kind of shoes are to be polished?|leather |constraint|
 |4|Which color do you  prefer|black and brown|constraint|
-|5|do you want the shoe to be cleaned before polishing| no|function|
-|6|do you want the battery backup or power backup?|battery |function|
-|7|what should be the duration of the shoe polishing machine ?|10 minute|constraint|
-|8|do you want the machine to notify after the polishing?|yes|function|
-|9|what sized shoe should we polished?|8|constraint|
-|10|is there a proper power supply at your home|it's not regular|objective|
+|5|Do you want the shoe to be cleaned before polishing| no|function|
+|6|Do you want the battery backup or power backup?|battery |function|
+|7|What should be the duration of the shoe polishing machine ?|10 minute|constraint|
+|8|Do you want the machine to notify after the polishing?|yes|function|
+|9|What should be the size of the shoe?|8|constraint|
+|10|Do you want the machine to show some signals when the wax is over|Yes|objective|
 |11|How many shoes should get polished at a time?|1|constraint|
 
 ### obtain the information through basic survey and customer interaction and arrive at requirements 
