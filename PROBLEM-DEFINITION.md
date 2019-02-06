@@ -18,12 +18,45 @@
 |9|what sized shoe should we polished?|8|constraint|
 |10|is there a proper power supply at your home|it's not regular|objective|
 
-### Requirement table from the survey
-|s1.No.|observation from lit survey|requirements|
+### obtain the information through basic survey and customer interaction and arrive at requirements 
+
+|S1 No.|observation from lit survey|requirements|
 |------|---------------------------|------------|
 |1|based on the cost of competing similar products in the market|within 5000|
 |2|what should be duration of working of the machine|10 minutes|
-|3|
+|3|                                  | |
+### 1.1 Identify client's objectives
+Step 1:Prepare a list of Design objectives
+
+
+|sl.No|Objectives|
+|-----|----------|
+|1|The system should be comfortable with user.|
+|2|It should be portable.|
+|3|Machine should be flexible.|
+|4|Accuracy in system.|
+
+### 1.2 Prioritize the designed objectives
+
+Priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
+
+|objectives|Accuracy in system|portability|user friendly|priority|
+|----------|------------------|-----------|-------------|--------|
+|Accuracy in system|------|1|1|2|
+|portability|0|-------|0|0|
+|user friendly|0|1|-------|1|
+|Priority|0|2|1|------|
+
+### Rank the objectives in order of decreasing value of importance and the list is
+1. Accuracy in system
+1. User friendly
+1. Portable
+
+  Based on the information gathered through interaction with client,initial survey and completing the phase 1.1 the problem definition is formulated as follows
+
+### Problem definition version 1.1
+
+
 
 
 
