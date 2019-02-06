@@ -58,3 +58,10 @@ The main components are the servo and sensors,and the obvious components like ar
 |2|Servo|PWM (Pulse width modulation)|https://circuitdigest.com/article/servo-motor-basics|
 |3|Infrared Sensors|Infrared radiation|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
 |4|DC motor|Electro-magnetic induction|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
+
+### 6.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+
+### 
+
+
+
