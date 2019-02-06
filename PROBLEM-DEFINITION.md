@@ -7,10 +7,10 @@
 
 |Sl NO.|QUESTIONS SUCH AS|ANSWERS|CATEGORY|
 |-------|-----------------|-------|--------|
-|1|What Should be the cost Of the shoe polishing machine?|Within 5000|Constraint|
-|2|What should be size of the machine?|45*45 cm|constraint|
-|3|what kind of shoe you use?|leather |constraint|
-|4|which color do you  prefer|black and brown|constraint|
+|1|What should be the cost of the shoe polishing machine?|upto Rs.5000|Constraint|
+|2|What should be size of the machine?||constraint|
+|3|What kind of shoes are to be polished?|leather |constraint|
+|4|Which color do you  prefer|black and brown|constraint|
 |5|do you want the shoe to be cleaned before polishing| no|function|
 |6|do you want the battery backup or power backup?|battery |function|
 |7|what should be the duration of the shoe polishing machine ?|10 minute|constraint|
