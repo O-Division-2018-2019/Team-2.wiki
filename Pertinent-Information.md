@@ -61,17 +61,36 @@ The main components are the servo and sensors,and the obvious components like ar
 
 ### 6.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
- ### polishing Machine
-1. placing our shoes in the machine and changing the orientation of our foot. This machine has two brushes rotating at high speed and keeping our foot into the machine so as to touch the shoe surface to the rollers.
+ ### 1. polishing Machine
+ placing our shoes in the machine and changing the orientation of our foot. This machine has two brushes rotating at high speed and keeping our foot into the machine so as to touch the shoe surface to the rollers.
 ![](https://avroindia.com/images/ss1-b.png)
 
-### Hand Polishing Machine
-2.holding the machine in our hand and moving it over the shoe surface. this has got a rotating brush which keeps on rotating and thus it removes the dust on the shoe.
+### 2.Hand Polishing Machine 
+holding the machine in our hand and moving it over the shoe surface. this has got a rotating brush which keeps on rotating and thus it removes the dust on the shoe.
 
 ![](https://sc02.alicdn.com/kf/HTB1E57pJVXXXXciXpXXq6xXFXXXQ/Best-Shoe-Polish-Machine-Portable-Shoe-Polisher.jpg_350x350.jpg)
    
 
+### 3.shoe polishing brushes
 
+ Shoe shine brushes don’t require much maintenance,Hold the shoe itself and clean all around by our self
 ![](https://images-na.ssl-images-amazon.com/images/I/61wmPK5EwwL._UX395_.jpg)
+
+### 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+
+### Local Marketing places
+
+
+1.  Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+1. Core Technologies : Near court circle, Dharwad1
+1. Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+
+### Online marketing places
+
+1. Flipkart
+1. Amazon
+1. Robokart
+
+
 
 
