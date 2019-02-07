@@ -8,7 +8,7 @@
 |Sl NO.|QUESTIONS SUCH AS|ANSWERS|CATEGORY|
 |-------|-----------------|-------|--------|
 |1|What should be the cost of the shoe polishing machine?|upto Rs.5000|Constraint|
-|2|What should be size of the machine?|small|objective|
+|2|What should be size of the machine?|3 ft.|constraint|
 |3|What kind of shoes are to be polished?|leather |constraint|
 |4|Which color do you  prefer|black and brown|constraint|
 |5|What other features are expected?| play music while polishing or display digitalized time on the top|objective|
