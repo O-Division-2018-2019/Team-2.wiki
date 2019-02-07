@@ -13,9 +13,9 @@
 |4|Which color do you  prefer|black and brown|constraint|
 |5|What other features are expected?| play music while polishing or display digitalized time on the top|objective|
 |6|Do you want the battery backup or power backup?|battery |function|
-|7|What should be the duration of the shoe polishing machine ?|5 minute|constraint|
-|8|Do you want the machine to notify after the polishing?|yes|function|
-|9|What should be the size of the shoe?|8|constraint|
+|7|What is the time limit to manufacture a machine?|3 months |constraint|
+|8|How much time should the machine take to polish a single shoe?|5 minutes|constraint|
+|9|Do you want the machine to notify after the polishing?|yes|function|
 |10|Do you want the machine to show some signals when the wax is over?|Yes|objective|
 |11|How many shoes should get polished at a time?|1|constraint|
 
