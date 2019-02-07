@@ -25,6 +25,7 @@
 |2|Instructions should be given to the machine for identifying the shoe colour |It should differentiate between black and brown colour |
 |3|The shoe should not be turned for polishing i.e. the shoe should be polished keeping in the same angle |Different brushes should be set in different angles for polishing the shoe in single angle |
 |4|In order to keep the shoe safe | The machine must be made safe|
+
 ### 1.1 Identify client's objectives
 Step 1:Prepare a list of Design objectives
 
@@ -41,14 +42,17 @@ Step 1:Prepare a list of Design objectives
 
 Priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
 
-|objectives|Accuracy in system|portability|user friendly|safety|priority|
-|----------|------------------|-----------|-------------|------|--------|
-|Accuracy in system|------|0|0|0|0|
-|portability|0|-------|0|1|1|
-|user friendly|1|1|-------|0|2|
-|safety|1|1|1|------|3|
+
+|objectives|Accuracy in system|Polishing|portability|user friendly|safety|priority|
+|----------|------------------|---------|-----------|-------------|------|--------|
+|Accuracy in system|------|0|0|0|0|0|
+|polishing|1|------|1|1|1|4|
+|portability|0|-------|0|1|0|1|
+|user friendly|1|0|0|------|1|2|
+|safety|1|0|1|1|------|3|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
+1. polishing
 1. safety
 1. User friendly
 1. Portable
