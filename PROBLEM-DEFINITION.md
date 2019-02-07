@@ -11,12 +11,12 @@
 |2|What should be size of the machine?|small|objective|
 |3|What kind of shoes are to be polished?|leather |constraint|
 |4|Which color do you  prefer|black and brown|constraint|
-|5|Do you want the shoe to be cleaned before polishing| no|function|
+|5|What other features are expected?| play music while polishing or display digitalized time on the top|objective|
 |6|Do you want the battery backup or power backup?|battery |function|
 |7|What should be the duration of the shoe polishing machine ?|5 minute|constraint|
 |8|Do you want the machine to notify after the polishing?|yes|function|
 |9|What should be the size of the shoe?|8|constraint|
-|10|Do you want the machine to show some signals when the wax is over|Yes|objective|
+|10|Do you want the machine to show some signals when the wax is over?|Yes|objective|
 |11|How many shoes should get polished at a time?|1|constraint|
 
 ### obtain the information through basic survey and customer interaction and arrive at requirements 
@@ -25,7 +25,8 @@
 |------|---------------------------|------------|
 |1|Based on the budget set by the customer| The cost should not exceed Rs.5000|
 |2|Instructions should be given to the machine for identifying the shoe colour |It should differentiate between black and brown colour |
-|3|The shoe should not be turned for polishing i.e. the shoe should be polished keeping in the same angle |Different brushes should be set in different angles for polishing the shoe in single angle. |
+|3|The shoe should not be turned for polishing i.e. the shoe should be polished keeping in the same angle |Different brushes should be set in different angles for polishing the shoe in single angle |
+|4|In order to keep the shoe safe | The machine must be made safe|
 ### 1.1 Identify client's objectives
 Step 1:Prepare a list of Design objectives
 
