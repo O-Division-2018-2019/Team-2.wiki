@@ -11,11 +11,11 @@
 |3|What kind of shoes are to be polished?|leather |constraint|
 |4|Which color do you  prefer|black and brown|constraint|
 |5|What other features are expected?| play music while polishing or display digitalized time on the top|function|
-|7|What is the time limit to manufacture a machine?|3 months |constraint|
-|8|How much time should the machine take to polish a single shoe?|5 minutes|constraint|
-|9|Do you want the machine to notify after the polishing?|yes|function|
-|10|Do you want the machine to show some signals when the wax is over?|Yes|objective|
-|11|How many shoes should get polished at a time?|1|constraint|
+|6|What is the time limit to manufacture a machine?|3 months |constraint|
+|7|How much time should the machine take to polish a single shoe?|5 minutes|constraint|
+|8|Do you want the machine to notify after the polishing?|yes|function|
+|9|Do you want the machine to show some signals when the wax is over?|Yes|objective|
+|10|How many shoes should get polished at a time?|1|constraint|
 
 ### obtain the information through basic survey and customer interaction and arrive at requirements 
 
