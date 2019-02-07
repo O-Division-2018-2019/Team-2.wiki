@@ -1,9 +1,9 @@
 # PROBLEM DEFINITION
  DESIGNERS - SUNIDHI, VINEET, VIPUL &TANUJA
 
- USERS- CUSTOMER
+ USERS - CUSTOMER
 
- CLIENT-MACHINE OWNER
+ CLIENT - V & T Shoe Care Company
 
 |Sl NO.|QUESTIONS SUCH AS|ANSWERS|CATEGORY|
 |-------|-----------------|-------|--------|
@@ -23,9 +23,9 @@
 
 |S1 No.|observation from lit survey|requirements|
 |------|---------------------------|------------|
-|1|based on the cost of competing similar products in the market|within 5000|
-|2|what should be duration of working of the machine|10 minutes|
-|3|                                  | |
+|1|Based on the budget set by the customer| The cost should not exceed Rs.5000|
+|2|Instructions should be given to the machine for identifying the shoe colour |It should differentiate between black and brown colour |
+|3|The shoe should not be turned for polishing i.e. the shoe should be polished keeping in the same angle |Different brushes should be set in different angles for polishing the shoe in single angle. |
 ### 1.1 Identify client's objectives
 Step 1:Prepare a list of Design objectives
 
