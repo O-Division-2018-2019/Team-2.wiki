@@ -8,11 +8,11 @@
 |Sl NO.|QUESTIONS SUCH AS|ANSWERS|CATEGORY|
 |-------|-----------------|-------|--------|
 |1|What should be the cost of the shoe polishing machine?|upto Rs.5000|Constraint|
-|2|What should be size of the machine?|3ft*3ft*3ft.|constraint|
+|2|What should be size of the machine?|3X3X3 ft.|constraint|
 |3|What kind of shoes are to be polished?|leather |constraint|
 |4|Which color do you  prefer|black and brown|constraint|
 |5|What other features are expected?| play music while polishing or display digitalized time on the top|function|
-|6|Do you want the battery backup or power backup?|battery |function|
+
 |7|What is the time limit to manufacture a machine?|3 months |constraint|
 |8|How much time should the machine take to polish a single shoe?|5 minutes|constraint|
 |9|Do you want the machine to notify after the polishing?|yes|function|
@@ -33,9 +33,10 @@ Step 1:Prepare a list of Design objectives
 
 |sl.No|Objectives|
 |-----|----------|
-|1|The system should be comfortable with user.|
+|1|The major objective is that the machine should clean and polish the shoe.|
+|1|The machine should be user friendly.|
 |2|It should be portable.|
-|3|Machine should be flexible.|
+|3|The price of the machine should be reasonable.|
 |4|Accuracy in system.|
 
 ### 1.2 Prioritize the designed objectives
