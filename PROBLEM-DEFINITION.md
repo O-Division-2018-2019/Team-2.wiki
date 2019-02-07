@@ -58,6 +58,13 @@ Priority among various objectives is set through a technique called Pair-wise co
 1. Portable
 1. accuracy in system
 
+
+### 1.3 Identify constraints 
+
+1. cost of the machine should not exceed Rs. 5000/-
+1. the size of the machine should not exceed 3X3X3 ft.
+1. the machine should be manufactured by 3 months.
+
   Based on the information gathered through interaction with client,initial survey and completing the phase 1.1 the problem definition is formulated as follows
 
 ### Problem definition version 1.1
