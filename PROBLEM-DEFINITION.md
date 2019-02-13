@@ -16,6 +16,7 @@
 |8|Do you want the machine to notify after the polishing?|yes|function|
 |9|Do you want the machine to show some signals when the wax is over?|Yes|objective|
 |10|How many shoes should get polished at a time?|1|constraint|
+|11|Based on what signals should the machine start polishing the shoe?|By identifying the registered fingerprints| Objective|
 
 ### obtain the information through basic survey and customer interaction and arrive at requirements 
 
