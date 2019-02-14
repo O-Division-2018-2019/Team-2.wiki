@@ -72,9 +72,15 @@ Design an automatic shoe polishing machine that must be user friendly, portable 
 1. The machine should be manufactured within 3 months.
 1. The machine should be manufactured by 3 months.
 
-### problem definition version 1.2
+### Problem definition version 1.2
 
 Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The shoe type which is to be polished should be leather. The cost of the machine should be within the budget.
+
+### 1.4 Establish function 
+
+1. The machine plays songs while polishing the shoe.
+1. It displays digitalized time.
+1. It s
 
 ### problem definition version 1.3
 
