@@ -46,10 +46,10 @@ Priority among various objectives is set through a technique called Pair-wise co
 
 |objective|Polishing|portability|user friendly|safety|priority|
 |---------|---------|-----------|-------------|------|--------|
-|polishing|1|------|1|1|1|4|
-|portability|0|0|------|1|0|1|
-|user friendly|1|0|0|------|1|2|
-|safety|1|0|1|1|------|3|
+|polishing|------|1|1|1|3|
+|portability|0|------|0|0|0|
+|user friendly|0|1|------|0|1|
+|safety|0|1|1|------|2|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
 1. polishing
