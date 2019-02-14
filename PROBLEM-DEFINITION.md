@@ -34,7 +34,7 @@ Step 1:Prepare a list of Design objectives
 |sl.No|Objectives|
 |-----|----------|
 |1|The primary objective is that the machine should clean and polish the shoe.|
-||The machine should be user friendly.|
+|2|The machine should be user friendly.|
 |3|It should be portable.|
 |4|The price of the machine should be reasonable.|
 |5|Machine should polish single shoe at a time.|
