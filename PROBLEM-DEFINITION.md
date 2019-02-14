@@ -80,7 +80,7 @@ Design an automatic shoe polishing machine that must be user friendly, portable 
 
 1. The machine plays songs while polishing the shoe.
 1. It displays digitalized time.
-1. It s
+1. It should show certain indications after polishing the shoe.
 
 ### problem definition version 1.3
 
