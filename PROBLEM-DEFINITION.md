@@ -81,10 +81,7 @@ use.the cost of machine should be machine should be polished ,wax polish should 
 ### problem definition version 1.3
 
 
-design an automatic shoe polishing machine that must be user friendly,portable,accurate in its work& should be safe to 
-use.the cost of machine should be machine should be polished ,wax polish should be black or brown size of the shoes to be polished be 8 in number one shoe should get polished at a time,time taken to polish one shoe should be within 5 minutes.
-the machine should notify user after polishing shoe,it should remove dust before polishing,the machine should have battery backup or power backup.
-
+Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The cost of the machine should be within the budget. The wax supplied for polishing the shoe should be black. The machine should show certain indications after the completion of the task. The machine should have battery backup or power backup.
 
 
 
