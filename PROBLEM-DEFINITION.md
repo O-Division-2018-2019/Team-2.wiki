@@ -64,24 +64,22 @@ Priority among various objectives is set through a technique called Pair-wise co
 
 ### Problem definition version 1.1
 
-design an automatic shoe polishing machine that must be user friendly,portable,accurate in its work& should be safe to use.
+Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use.
 
 ### 1.3 Identify constraints 
 
-1. cost of the machine should not exceed Rs. 5000/-
-1. the size of the machine should not exceed 3X3X3 ft.
-1. the machine should be manufactured by 3 months.
+1. Cost of the machine should not exceed Rs. 5000/-
+1. The machine should be manufactured within 3 months.
+1. The machine should be manufactured by 3 months.
 
 ### problem definition version 1.2
 
-design an automatic shoe polishing machine that must be user friendly,portable,accurate in its work& should be safe to 
-use.the cost of machine should be machine should be polished ,wax polish should be black or brown size of the shoes to be polished be 8 in number one shoe should get polished at a time,time taken to polish one shoe should be within 5 minutes.
-
+Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The shoe type which is to be polished should be leather. The cost of the machine should be within the budget.
 
 ### problem definition version 1.3
 
 
-Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The cost of the machine should be within the budget. The wax supplied for polishing the shoe should be black. The machine should show certain indications after the completion of the task. The machine should have battery backup or power backup.
+Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The cost of the machine should be within the budget. The wax supplied for polishing the shoe should be black.The machine should play music and display digitalized time. The machine should show certain indications after the completion of the task. The machine should have battery backup or power backup.
 
 
 
