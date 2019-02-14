@@ -44,9 +44,8 @@ Step 1:Prepare a list of Design objectives
 Priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
 
 
-|objectives|Accuracy in system|Polishing|portability|user friendly|safety|priority|
-|----------|------------------|---------|-----------|-------------|------|--------|
-|Accuracy in system|------|0|0|0|0|0|
+|objective|Polishing|portability|user friendly|safety|priority|
+|---------|---------|-----------|-------------|------|--------|
 |polishing|1|------|1|1|1|4|
 |portability|0|0|------|1|0|1|
 |user friendly|1|0|0|------|1|2|
