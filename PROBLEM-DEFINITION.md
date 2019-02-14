@@ -48,7 +48,7 @@ Priority among various objectives is set through a technique called Pair-wise co
 |----------|------------------|---------|-----------|-------------|------|--------|
 |Accuracy in system|------|0|0|0|0|0|
 |polishing|1|------|1|1|1|4|
-|portability|0|-------|0|1|0|1|
+|portability|0|0|------|1|0|1|
 |user friendly|1|0|0|------|1|2|
 |safety|1|0|1|1|------|3|
 
