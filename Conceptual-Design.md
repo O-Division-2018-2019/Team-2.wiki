@@ -1,0 +1,30 @@
+##  Problem Definition
+Design an automatic shoe polishing machine at lower price. The machine should be portable, safe and easy to use. It should be manufactured within 3 months and the cost should be within the budget set by the customer. The machine should be compact enough to so that it occupies small area. The machine should be designed in such a way that it can polish a shoe in 5 minutes. The machine should be able to show certain signals after completion of the task and even when the wax is over. The machine should polish the shoe only after scanning the registered room keys. Additional features include playing music while polishing the shoe and display digitalized time. 
+
+## List of Inputs and Outputs of the model
+|Inputs|Outputs|
+|------|-------|
+|  |  |
+|  |  |
+|  |  |
+
+## Black Box representation of the model
+
+
+
+
+
+
+
+
+
+
+## List of functions of robot
+|Functions|
+|---------|
+|Play music while polishing |
+|Display digitalized time|
+|Shows indications on completion of polishing the shoe|
+
+
+## Glass box representation of model in terms of requirements with respect to user actions.
