@@ -22,9 +22,20 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 ## List of functions of robot
 |Functions|
 |---------|
-|Play music while polishing |
-|Display digitalized time|
-|Shows indications on completion of polishing the shoe|
+|Scan the registered key.|
+|clean the shoe before polishing.|
+|Show indications after polishing the shoe.|
+|Show indications when the wax container is empty.|
 
 
 ## Glass box representation of model in terms of requirements with respect to user actions.
+
+
+
+
+## Alternative means of achieving the functions.
+|Functions|Mean 1|Mean 2|Mean 3|
+|---------|------|------|------|
+|Scan the registered key.|Read barcode.|Scan QR code.| |
+|Clean the shoe before polishing.|Vacuum suction.|Ultrasonic cleaning.|Brush.|
+|Show indications after polishing the shoe.|Beep sound.|Blinking light.|
