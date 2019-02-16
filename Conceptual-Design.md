@@ -36,6 +36,6 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 ## Alternative means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|
 |---------|------|------|------|
-|Scan the registered key.|Read barcode.|Scan QR code.| |
+|Scan the registered key.|Read barcode.|Scan QR code.|Scan data matrix. |
 |Clean the shoe before polishing.|Vacuum suction.|Ultrasonic cleaning.|Brush.|
-|Show indications after polishing the shoe.|Beep sound.|Blinking light.|
+|
