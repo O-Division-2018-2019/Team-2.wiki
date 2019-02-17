@@ -4,7 +4,7 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 ## List of Inputs and Outputs of the model
 |Inputs|Outputs|
 |------|-------|
-|  |  |
+|Electricity||
 |  |  |
 |  |  |
 
