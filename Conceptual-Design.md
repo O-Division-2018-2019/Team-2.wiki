@@ -6,7 +6,7 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 |------|-------|
 |Electricity|start on the machine|
 |scanning |working of shoe |
-|  |  |
+| Time(by user) | stop the working of machine |
 
 ## Black Box representation of the model
 
