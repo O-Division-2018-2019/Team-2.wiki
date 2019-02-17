@@ -38,4 +38,4 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 |---------|------|------|------|
 |Scan the registered key.|Read barcode.|Scan QR code.|Scan data matrix. |
 |Clean the shoe before polishing.|Vacuum suction.|Ultrasonic cleaning.|Brush.|
-|
+|Application of wax|Spray|Liquid|  |
