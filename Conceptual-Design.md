@@ -8,7 +8,8 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 |scanning |working of shoe |
 | Time(by user) | stop the working of machine |
 
-## Black Box representation of the model
+## Black Box representation of the mode
+
 
 
 
