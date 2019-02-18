@@ -23,8 +23,8 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 ## List of functions of robot
 |Functions|
 |---------|
-|Scan the registered key.|
-|clean the shoe before polishing.|
+|Accepting coins.|
+|clean the dust before polishing.|
 |Show indications after polishing the shoe.|
 |Show indications when the wax container is empty.|
 
