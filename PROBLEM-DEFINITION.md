@@ -79,7 +79,7 @@ Design an automatic shoe polishing machine that must be user friendly, portable 
 
 ### 1.4 Establish function 
 1. The machine should clean and polish the shoe
-1. The machine plays songs while polishing the shoe.
+1. The machine should scan the registered key.
 1. It displays digitilized time.
 1. It should notify after polishing the shoe.
 
