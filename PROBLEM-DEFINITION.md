@@ -86,7 +86,7 @@ Design an automatic shoe polishing machine that must be user friendly, portable 
 ### problem definition version 1.3
 
 
-Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The cost of the machine should be within Rs.5000.The machine should be able to polish a shoe within 5 minutes.The machine should not exceed the weight of 5kg. The wax supplied for polishing the shoe should be black.The machine should play music and display digitilized time. The machine should notify after the completion of the task. The machine should have battery backup or power backup.
+Design a system which can clean and polish the shoe of any size within 5 minutes.The machine should not exceed the weight of 5kg.The cost of the machine should be within Rs.5000. The wax supplied for polishing the shoe should be black in color. The machine should play music and display time in digital. The machine should notify after the completion of the task. The machine should have power backup.
 
 
 
