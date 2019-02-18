@@ -10,7 +10,7 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 
 ## Black Box representation of the mode
 
-https://user-images.githubusercontent.com/47130867/52956106-67327280-33b4-11e9-8002-5ebb30e21bf2.PNG
+![](https://user-images.githubusercontent.com/47130867/52956106-67327280-33b4-11e9-8002-5ebb30e21bf2.PNG)
 
 
 
