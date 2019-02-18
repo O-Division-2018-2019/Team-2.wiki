@@ -2,7 +2,7 @@
 ### NEED STATEMENT: AUTOMATIC SHOE POLISHING MACHINE
 ###  DESIGNERS - SUNIDHI, VINEET, VIPUL &TANUJA
 ###  USERS - CUSTOMER
-###  CLIENT - V & T Shoe Care Company
+###  CLIENT - V,T&S Shoe Care Company
 
 |Sl NO.|QUESTIONS SUCH AS|ANSWERS|CATEGORY|
 |-------|-----------------|-------|--------|
