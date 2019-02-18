@@ -17,6 +17,8 @@
 |9|Do you want the machine to show some signals when the wax is over?|Yes|objective|
 |10|How many shoes should get polished at a time?|1|constraint|
 |11|Based on what signals should the machine start polishing the shoe?|By identifying the registered fingerprints| Objective|
+|12|What should be the weight of the machine?|5kg|Constraint|
+|13|Should the machine clean the dust before polishing?|Yes|Function|
 
 ### obtain the information through basic survey and customer interaction and arrive at requirements 
 
@@ -66,25 +68,24 @@ Priority among various objectives is set through a technique called Pair-wise co
 Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use.
 
 ### 1.3 Identify constraints 
-
 1. Cost of the machine should not exceed Rs. 5000/-
 1. The machine should be manufactured within 3 months.
-1. The machine should be manufactured by 3 months.
+1. The machine should polish a shoe by 5 minutes.
 
 ### Problem definition version 1.2
 
-Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The shoe type which is to be polished should be leather. The cost of the machine should be within the budget.
+Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use.The machine  The shoe type which is to be polished should be leather. The cost of the machine should be within the budget.
 
 ### 1.4 Establish function 
-
+1. The machine should clean and polish the shoe
 1. The machine plays songs while polishing the shoe.
-1. It displays digitalized time.
-1. It should show certain indications after polishing the shoe.
+1. It displays digitilized time.
+1. It should notify after polishing the shoe.
 
 ### problem definition version 1.3
 
 
-Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The cost of the machine should be within the budget. The wax supplied for polishing the shoe should be black.The machine should play music and display digitalized time. The machine should show certain indications after the completion of the task. The machine should have battery backup or power backup.
+Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use. The cost of the machine should be within Rs.5000.The machine should be able to polish a shoe within 5 minutes. The wax supplied for polishing the shoe should be black.The machine should play music and display digitilized time. The machine should show certain indications after the completion of the task. The machine should have battery backup or power backup.
 
 
 
