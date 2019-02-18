@@ -17,7 +17,7 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 
 
 
-## List of functions of robot
+## List of functions of the system.
 |Functions|
 |---------|
 |Accepting coins.|
