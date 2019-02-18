@@ -58,7 +58,7 @@ Priority among various objectives is set through a technique called Pair-wise co
 1. safety
 1. User friendly
 1. Portable
-1. accuracy in system
+
 
 
   Based on the information gathered through interaction with client,initial survey and completing the phase 1.1 the problem definition is formulated as follows
@@ -71,6 +71,7 @@ Design an automatic shoe polishing machine that must be user friendly, portable 
 1. Cost of the machine should not exceed Rs. 5000/-
 1. The machine should be manufactured within 3 months.
 1. The machine should polish a shoe by 5 minutes.
+1. The machine should not exceed the weight of 5kg.
 
 ### Problem definition version 1.2
 
