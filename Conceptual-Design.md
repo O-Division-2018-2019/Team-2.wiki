@@ -5,12 +5,12 @@ Design an automatic shoe polishing machine at lower price. The machine should be
 |Inputs|Outputs|
 |------|-------|
 |Electricity|start on the machine|
-|scanning |working of shoe |
-| Time(by user) | stop the working of machine |
+|Scanning room key  |working of shoe |
+| Time (by user) | stop the working of machine |
 
 ## Black Box representation of the mode
 
-
+https://user-images.githubusercontent.com/47130867/52956106-67327280-33b4-11e9-8002-5ebb30e21bf2.PNG
 
 
 
