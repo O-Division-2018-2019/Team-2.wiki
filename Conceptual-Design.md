@@ -1,5 +1,5 @@
 ##  Problem definition
-Design a system which can clean and polish leather shoes within 5 minutes. The machine should be portable, safe and easy to use. It should be manufactured within 3 months and the cost should not exceed Rs.5000. The machine should be compact enough so that it occupies small area. The machine should be able to notify after polishing the shoe and even when the wax is over. The machine should polish the shoe only after scanning the registered room keys. Additional features include playing music while polishing the shoe and display digitalized time. 
+Design a system which can clean and polish leather shoes within 5 minutes. The machine should be portable, safe and easy to use. It should be manufactured within 3 months and the cost should not exceed Rs.5000. The machine should 80cm X 50cm X 30cm. The machine should be able to notify after polishing the shoe and even when the wax is over. The machine should polish the shoe only after scanning the registered room keys. Additional features include playing music while polishing the shoe and display digitalized time. 
 
 ## List of Inputs and Outputs of the model
 |Inputs|Outputs|
