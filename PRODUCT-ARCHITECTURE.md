@@ -26,9 +26,9 @@
 |-Score||||||
 |Total||||||
 
-### The Best Concept Selected is Design 
+##  The Best Concept Selected is Design 
 
-Justification :
+### Justification :
 
 |Design Ideal No.|Objectives |Score given|      Justification     |
 |----------------|-----------|-----------|------------------------|
