@@ -21,8 +21,8 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 |Functions|
 |---------|
 |1. The machine should clean and polish the shoe.|
-|1. It should scan the registered key.|
-|1. It should notify the user after polishing the shoe.|
+|2. It should scan the registered key.|
+|3. It should notify the user after polishing the shoe.|
 
 ![](https://user-images.githubusercontent.com/47130867/52966998-bab1ba00-33ce-11e9-80a3-25d9b7b129f1.jpeg)
 
