@@ -37,5 +37,5 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 |Functions|Mean 1|Mean 2|Mean 3|
 |---------|------|------|------|
 |1.  The machine should clean the shoe.|Wiping method.|Vacuum suction.|Using brush.|
-|1.  Scan the registered key.|Scan Data matrix.|Read Barcode.|Scan QR code.|
-|1.  Show notification after polishing.|Beep sound.|Vibration.|Blinking light.|
+|2.  Scan the registered key.|Scan Data matrix.|Read Barcode.|Scan QR code.|
+|3.  Show notification after polishing.|Beep sound.|Vibration.|Blinking light.|
