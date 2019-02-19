@@ -33,20 +33,20 @@
 |Design Ideal No.|Objectives |Score given|      Justification     |
 |----------------|-----------|-----------|------------------------|
 |1|Polishing|||
-|1|Safety|||
-|1|User Friendly|||
-|1|Portable |||
+||Safety|||
+||User Friendly|||
+||Portable |||
 |2|Polishing||
-|2|Safety|||
-|2|User Friendly|||
-|2|Portable|||
+||Safety|||
+||User Friendly|||
+||Portable|||
 |3|Polishing|||
-|3|Safety|||
-|3|User Friendly|||
-|3|Portable|||
+||Safety|||
+||User Friendly|||
+||Portable|||
 |4|Polishing|||
-|4|Safety|||
-|4|User Friendly|||
-|4|Portable|||
+||Safety|||
+||User Friendly|||
+||Portable|||
 
  
