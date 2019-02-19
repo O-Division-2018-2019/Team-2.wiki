@@ -14,4 +14,12 @@
 |safety|-----|
 |user friendly|-----|
 |portable|------|
+
+## PUGH Chart
+|objectives|weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Polishing||||||
+|Safety||||||
+|User Friendly||||||
+|Portable||||||
  
