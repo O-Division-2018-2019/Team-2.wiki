@@ -45,3 +45,4 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 ![](https://user-images.githubusercontent.com/47130867/53016994-fbfca500-3474-11e9-938d-1b50aeeecdb7.PNG)
 
 ## concept 2
+![](https://user-images.githubusercontent.com/47130867/53017511-2c910e80-3476-11e9-85dd-c8335b0bdb8f.jpeg)
