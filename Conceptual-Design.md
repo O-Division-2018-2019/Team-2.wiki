@@ -4,9 +4,9 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 ## List of Inputs and Outputs of the model
 |Inputs|Outputs|
 |------|-------|
-|Electricity|start on the machine|
-|Scanning room key  |working of shoe |
-| Time (by user) | stop the working of machine |
+|power supply(Electricity)|Mechanical Work|
+|Materials(Dusty and muddy shoe)  |Polished shoe |
+| Data(scanning data) |Act according to data|
 
 ## Black Box representation of the mode
 
