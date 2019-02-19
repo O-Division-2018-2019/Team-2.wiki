@@ -1,22 +1,22 @@
-# conceptual design 
+# Conceptual design 
 
-### below are the identified and prioritized objectives 
+### Below are the identified and prioritized objectives 
 
-1. polishing.
-1. safety.
-1. user friendly.
-1. portable.
+1. Polishing.
+1. Safety.
+1. User friendly.
+1. Portable.
 
 ### Assign weightage for the stated objectives .
-|objectives|weightage|
+|Objectives|weightage|
 |----------|---------|
-|polishing||
-|safety||
-|user friendly||
-|portable||
+|Polishing||
+|Safety||
+|User friendly||
+|Portable||
 
 ## PUGH Chart
-|objectives|weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|Objectives|weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Polishing||||||
 |Safety||||||
@@ -29,8 +29,24 @@
 ### The Best Concept Selected is Design 
 
 Justification :
+
 |Design Ideal No.|Objectives |Score given|      Justification     |
 |----------------|-----------|-----------|------------------------|
+|1|Polishing|||
 |1|Safety|||
+|1|User Friendly|||
+|1|Portable |||
+|2|Polishing||
+|2|Safety|||
+|2|User Friendly|||
+|2|Portable|||
+|3|Polishing|||
+|3|Safety|||
+|3|User Friendly|||
+|3|Portable|||
+|4|Polishing|||
+|4|Safety|||
+|4|User Friendly|||
+|4|Portable|||
 
  
