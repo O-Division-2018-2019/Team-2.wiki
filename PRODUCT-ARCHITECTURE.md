@@ -7,4 +7,11 @@
 1. user friendly.
 1. portable.
 
+### Assign weightage for the stated objectives .
+|objectives|weightage|
+|----------|---------|
+|polishing|----|
+|safety|-----|
+|user friendly|-----|
+|portable|------|
  
