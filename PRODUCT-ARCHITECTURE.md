@@ -10,10 +10,10 @@
 ### Assign weightage for the stated objectives .
 |objectives|weightage|
 |----------|---------|
-|polishing|----|
-|safety|-----|
-|user friendly|-----|
-|portable|------|
+|polishing||
+|safety||
+|user friendly||
+|portable||
 
 ## PUGH Chart
 |objectives|weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
@@ -22,4 +22,15 @@
 |Safety||||||
 |User Friendly||||||
 |Portable||||||
+|+ Score||||||
+|-Score||||||
+|Total||||||
+
+### The Best Concept Selected is Design 
+
+Justification :
+|Design Ideal No.|Objectives |Score given|      Justification     |
+|----------------|-----------|-----------|------------------------|
+|1|Safety|||
+
  
