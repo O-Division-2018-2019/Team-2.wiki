@@ -41,3 +41,7 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 |3.  Show indication after polishing the shoe.|Beep sound.|Vibration.|Blinking light.|
 |4.  sense the presence of the shoe and start the process.|----|-----|-----|
 ## concept 1
+
+![](https://user-images.githubusercontent.com/47130867/53016994-fbfca500-3474-11e9-938d-1b50aeeecdb7.PNG)
+
+## concept 2
