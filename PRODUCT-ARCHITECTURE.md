@@ -36,8 +36,8 @@
 ||Safety|Datum||
 ||User Friendly|Datum||
 ||Portable |Datum||
-|2|Polishing|-||
-||Safety|+||
+|2|Polishing|-|Design 2 is not as efficient as Design 1 in case of polishing.|
+||Safety|+|Design 2 is more safe when compared to Design 1|
 ||User Friendly|0||
 ||Portable|0||
 |3|Polishing|++||
