@@ -62,10 +62,10 @@
 
 | |Sub system 2|Sub system 3|Sub system 3|
 |-|------------|------------|------------|
-|Energy interaction ||||
-|Data interaction ||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction |Yes|Yes|No|
+|Data interaction |No|Yes|Yes|
+|Material interaction|No|Yes|No|
+|Spatial interaction|Yes|Yes|No|
 
 ### Explanation :
 
@@ -73,10 +73,10 @@
 
 |  |Sub system 1|Sub system 3|Sub system 4|
 |--|------------|------------|------------|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction|Yes|Yes|No|
+|Data interaction|No|Yes|No|
+|Material interaction|No|No|No|
+|Spatial interaction|Yes|Yes|Yes|
 
 ### Explanation :   
 
@@ -84,10 +84,10 @@
 
 | |Sub system 1|Sub system 2|Sub system 4|
 |-|------------|------------|------------|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|No|Yes|Yes|
+|Material interaction|Yes|No|No|
+|Spatial interaction|Yes|Yes|Yes|
 
 ###  explanation :
 
@@ -95,10 +95,10 @@
 
 | |Sub system 1|Sub system 2| Sub system 3|
 |-|------------|------------|-------------|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Energy interaction|No|No|No|
+|Data interaction|Yes|No|No|
+|Material interaction|No|No|No|
+|Spatial interaction|Yes|Yes|Yes|
 
 ### Explanation :
 
