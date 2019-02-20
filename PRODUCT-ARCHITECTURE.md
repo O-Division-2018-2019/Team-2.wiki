@@ -18,10 +18,10 @@
 ## PUGH Chart
 |Objectives|weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Polishing|9|Datum||||
-|Safety|7|Datum||||
-|User Friendly|5|Datum||||
-|Portable|4|Datum||||
+|Polishing|9|Datum|0|||
+|Safety|7|Datum|+|||
+|User Friendly|5|Datum|0|||
+|Portable|4|Datum|-|||
 |+ Score||||||
 |-Score||||||
 |Total||||||
