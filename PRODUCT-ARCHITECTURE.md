@@ -67,7 +67,7 @@
 |Material interaction||||
 |Spatial interaction||||
 
-Explanation :
+### Explanation :
 
 ### Subsystem 2
 
@@ -78,6 +78,8 @@ Explanation :
 |Material interaction||||
 |Spatial interaction||||
 
+### Explanation :   
+
 ### Sub system 3
 
 | |Sub system 1|Sub system 2|Sub system 4|
@@ -87,6 +89,8 @@ Explanation :
 |Material interaction||||
 |Spatial interaction||||
 
+###  explanation :
+
 ### Sub system 4
 
 | |Sub system 1|Sub system 2| Sub system 3|
@@ -95,6 +99,8 @@ Explanation :
 |Data interaction||||
 |Material interaction||||
 |Spatial interaction||||
+
+### Explanation :
 
 
 
