@@ -39,7 +39,7 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 |1.  application of wax.|spray.|sponge.|brush.|
 |2.  clean the shoe before polishing.|brush.|wiping method.|vacuum section.|
 |3.  Show indication after polishing the shoe.|Beep sound.|Vibration.|Blinking light.|
-|4.  sense the presence of the shoe and start the process.|----|-----|-----|
+|4.  sense the presence of the shoe and start the process.|sensor|Button at the place where shoe will be kept||
 ## concept 1
 
 ![](https://user-images.githubusercontent.com/47130867/53016994-fbfca500-3474-11e9-938d-1b50aeeecdb7.PNG)
