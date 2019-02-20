@@ -18,13 +18,13 @@
 ## PUGH Chart
 |Objectives|weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Polishing|9|Datum|-|++|0|
+|Polishing|9|Datum|+|++|0|
 |Safety|7|Datum|+|+|+|
 |User Friendly|5|Datum|0|++|+|
 |Portable|4|Datum|0|+|0|
-|+ Score|||1|6|2|
-|-Score|||1|0|0|
-|Total||0|0|6|2|
+|+ Score|||2|6|2|
+|-Score|||0|0|0|
+|Total||0||6|2|
 
 ##  The Best Concept Selected is Design 3 
 
@@ -36,8 +36,8 @@
 ||Safety|Datum||
 ||User Friendly|Datum||
 ||Portable |Datum||
-|2|Polishing|-|Design 2 is not as efficient as Design 1 in case of polishing.|
-||Safety|+|Design 2 is more safe when compared to Design 1|
+|2|Polishing|-||
+||Safety|+||
 ||User Friendly|0||
 ||Portable|0||
 |3|Polishing|++||
@@ -48,5 +48,16 @@
 ||Safety|+||
 ||User Friendly|+||
 ||Portable|0||
+
+### Identify the subsystem list:
+
+|SI.No|Sub System Name|
+|-----|---------------|
+|1||
+|2||
+|3||
+|4||
+
+ 
 
  
