@@ -18,13 +18,13 @@
 ## PUGH Chart
 |Objectives|weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Polishing|9|Datum|0|||
-|Safety|7|Datum|+|||
-|User Friendly|5|Datum|0|||
-|Portable|4|Datum|-|||
-|+ Score||||||
-|-Score||||||
-|Total||||||
+|Polishing|9|Datum|-|++|0|
+|Safety|7|Datum|+|+|+|
+|User Friendly|5|Datum|0|++|+|
+|Portable|4|Datum|0|+|0|
+|+ Score|||1|6|2|
+|-Score|||1|0|0|
+|Total||0|0|6|2|
 
 ##  The Best Concept Selected is Design 3 
 
@@ -36,17 +36,17 @@
 ||Safety|Datum||
 ||User Friendly|Datum||
 ||Portable |Datum||
-|2|Polishing||
-||Safety|||
-||User Friendly|||
-||Portable|||
-|3|Polishing|||
-||Safety|||
-||User Friendly|||
-||Portable|||
-|4|Polishing|||
-||Safety|||
-||User Friendly|||
-||Portable|||
+|2|Polishing|-|
+||Safety|+||
+||User Friendly|0||
+||Portable|0||
+|3|Polishing|++||
+||Safety|+||
+||User Friendly|++||
+||Portable|+||
+|4|Polishing|0||
+||Safety|+||
+||User Friendly|+||
+||Portable|0||
 
  
