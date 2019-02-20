@@ -32,10 +32,10 @@
 
 |Design Ideal No.|Objectives |Score given|      Justification     |
 |----------------|-----------|-----------|------------------------|
-|1|Polishing|||
-||Safety|||
-||User Friendly|||
-||Portable |||
+|1|Polishing|Datum||
+||Safety|Datum||
+||User Friendly|Datum||
+||Portable |Datum||
 |2|Polishing||
 ||Safety|||
 ||User Friendly|||
