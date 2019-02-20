@@ -54,9 +54,19 @@
 |SI.No|Sub System Name|
 |-----|---------------|
 |1|Wax Storing Unit|
-|2| |
-|3||
-|4||
+|2|Dusting unit|
+|3|Shoe polishing unit|
+|4|Notification unit|
+
+### Subsystem 1
+
+| |Sub system 2|Sub system 3|Sub system 3|
+|-|------------|------------|------------|
+|Energy interaction ||||
+|Data interaction ||||
+|Material interaction||||
+|Spatial interaction||||
+
 
 
 
