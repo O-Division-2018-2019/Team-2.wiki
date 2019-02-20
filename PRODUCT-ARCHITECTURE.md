@@ -36,7 +36,7 @@
 ||Safety|Datum||
 ||User Friendly|Datum||
 ||Portable |Datum||
-|2|Polishing|-|
+|2|Polishing|-||
 ||Safety|+||
 ||User Friendly|0||
 ||Portable|0||
