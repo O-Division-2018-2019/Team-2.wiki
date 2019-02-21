@@ -22,7 +22,7 @@
 |Safety|7|Datum|+|+|+|
 |User Friendly|5|Datum|0|++|+|
 |Portable|4|Datum|0|+|0|
-|+ Score|||2|6|2|
+|+ Score|||16|39|12|
 |-Score|||0|0|0|
 |Total||0||6|2|
 
