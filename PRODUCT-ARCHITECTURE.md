@@ -32,10 +32,10 @@
 
 |Design Ideal No.|Objectives |Score given|      Justification     |
 |----------------|-----------|-----------|------------------------|
-|1|Polishing|Datum||
-||Safety|Datum||
-||User Friendly|Datum||
-||Portable |Datum||
+|1|Polishing|Datum|---|
+||Safety|Datum|---|
+||User Friendly|Datum|---|
+||Portable |Datum|---|
 |2|Polishing|-|design 1 is more efficient in polishing than design 2.|
 ||Safety|+|Design 2 is more safe than design 1.|
 ||User Friendly|0|Design 1 and design 2 are equally user friendly.|
