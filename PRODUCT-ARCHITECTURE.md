@@ -67,7 +67,7 @@
 |Material interaction|No|Yes|No|
 |Spatial interaction|Yes|Yes|No|
 
-### Explanation :
+### Explanation : There
 
 ### Subsystem 2
 
