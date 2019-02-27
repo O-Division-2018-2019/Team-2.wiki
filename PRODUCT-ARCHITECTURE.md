@@ -67,7 +67,8 @@
 |Material interaction|No|Yes|No|
 |Spatial interaction|Yes|Yes|No|
 
-### Explanation : There is energy interaction between Wax storing unit and dusting unit. Energy is transmitted to shoe polishing unit because after working of the wax storing unit the shoe polishing unit starts working. There is data interaction between wax storing unit and shoe polishing unit, as the data is sent to the shoe polishing unit to polish the shoe after the wax is applied.
+### Explanation : 
+There is energy interaction between Wax storing unit and dusting unit. Energy is transmitted to shoe polishing unit because after working of the wax storing unit the shoe polishing unit starts working. There is data interaction between wax storing unit and shoe polishing unit, as the data is sent to the shoe polishing unit to polish the shoe after the wax is applied.
 
 ### Subsystem 2
 
