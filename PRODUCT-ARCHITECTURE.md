@@ -41,8 +41,8 @@
 ||User Friendly|0|Design 1 and design 2 are equally user friendly.|
 ||Portable|0|Design 1 and design 2 are almost same in size and hence they are equally portable.|
 |3|Polishing|++|Design 3|
-||Safety|+|Design 3 is mor efficient than Design 1|
-||User Friendly|++||
+||Safety|+|Design 3 is more efficient than Design 1|
+||User Friendly|++|This is the most useful machine which can be handled on one command|
 ||Portable|+|Design 3 is more efficient than Design 1|
 |4|Polishing|0|Design 4 and Design 1 are almost same and hence are equally portable|
 ||Safety|+|Design 4 is more safe than Design 1|
