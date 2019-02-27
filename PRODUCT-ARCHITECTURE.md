@@ -41,7 +41,7 @@
 ||User Friendly|0|Design 1 and design 2 are equally user friendly.|
 ||Portable|0|Design 1 and design 2 are almost same in size and hence they are equally portable.|
 |3|Polishing|++|Design 3|
-||Safety|+||
+||Safety|+|Design 3 is mor efficient than Design 1|
 ||User Friendly|++||
 ||Portable|+||
 |4|Polishing|0||
