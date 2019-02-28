@@ -91,7 +91,8 @@ The wax is applied to the shoe after dusting so there is energy interaction betw
 |Material interaction|Yes|No|No|
 |Spatial interaction|Yes|Yes|Yes|
 
-###  explanation :
+###  Explanation :
+When the Shoe is dusted, it undergoes the next process of polishing. Therefore this shows there is energy interaction between Wax storing unit and shoe polishing unit. Based on the data of wax storing unit, the machine polishes the shoe. As the material stored is used in polishing the shoe, there is material interaction between Wax storing unit and shoe polishing unit.  There is spatial interaction between the sub system 1, sub system 2, sub system 3, sub system 4.
 
 ### Sub system 4
 
@@ -103,6 +104,7 @@ The wax is applied to the shoe after dusting so there is energy interaction betw
 |Spatial interaction|Yes|Yes|Yes|
 
 ### Explanation :
+There is data interaction between wax storing unit and dusting unit as after dusting the wax application is done.  There is spatial interaction between the sub system 1, sub system 2, sub system 3, sub system 4.
 
 
 
