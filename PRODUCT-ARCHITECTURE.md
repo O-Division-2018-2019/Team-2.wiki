@@ -24,7 +24,7 @@
 |Portable|4|Datum|0|+|0|
 |+ Score|||16|39|12|
 |-Score|||0|0|0|
-|Total||0||6|2|
+|Total||0|16|6|2|
 
 ##  The Best Concept Selected is Design 3 
 
