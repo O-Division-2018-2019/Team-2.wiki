@@ -53,9 +53,9 @@
 
 |SI.No|Sub System Name|
 |-----|---------------|
-|1|Wax Storing Unit|
+|1|Shoe polishing Unit|
 |2|Dusting unit|
-|3|Shoe polishing unit|
+|3|Wax storing unit|
 |4|Notification unit|
 
 ### Subsystem 1
