@@ -55,56 +55,45 @@
 |-----|---------------|
 |1|Shoe polishing Unit|
 |2|Dusting unit|
-|3|Wax storing unit|
-|4|Notification unit|
+|3|Bluetooth module|
 
 ### Subsystem 1
 
-| |Sub system 2|Sub system 3|Sub system 4|
-|-|------------|------------|------------|
-|Energy interaction |Yes|Yes|No|
-|Data interaction |No|Yes|no|
-|Material interaction|No|Yes|No|
-|Spatial interaction|Yes|Yes|No|
+| |Sub system 2|Sub system 3|
+|-|------------|------------|
+|Energy interaction |Yes|Yes|
+|Data interaction |No|Yes|
+|Material interaction|No|Yes|
+|Spatial interaction|Yes|Yes|
 
 ### Explanation : 
 There is energy interaction between Wax storing unit and dusting unit. Energy is transmitted to shoe polishing unit because after working of the wax storing unit the shoe polishing unit starts working. There is data interaction between wax storing unit and shoe polishing unit, as the data is sent to the shoe polishing unit to polish the shoe after the wax is applied. The wax is applied to shoe, the shoe is polished in subsystem 3 so there is material interaction between wax storing unit and and the shoe polishing unit. There is spatial interaction between the sub system 1 and subsystem 2 as well as sub system 1 and sub system 3.
 
 ### Subsystem 2
 
-|  |Sub system 1|Sub system 3|Sub system 4|
-|--|------------|------------|------------|
-|Energy interaction|Yes|Yes|No|
-|Data interaction|No|Yes|No|
-|Material interaction|No|No|No|
-|Spatial interaction|Yes|Yes|Yes|
+|  |Sub system 1|Sub system 3|
+|--|------------|------------|
+|Energy interaction|Yes|Yes|
+|Data interaction|No|Yes|
+|Material interaction|No|No|
+|Spatial interaction|Yes|Yes|
 
 ### Explanation : 
-The wax is applied to the shoe after dusting so there is energy interaction between the subsystem 2 and sub system 1. After dusting the shoe it is polished in the sub system 3 so the energy is transferred between the sub system 2 and sub system 3. The data interaction is present between the sub system 3 and sub system 1. There is spatial interaction between the sub system 1, sub system 2, sub system 3, sub system 4.
+The wax is applied to the shoe after dusting so there is energy interaction between the subsystem 2 and sub system 1. After dusting the shoe it is polished in the sub system 3 so the energy is transferred between the sub system 2 and sub system 3. The data interaction is present between the sub system 3 and sub system 1. There is spatial interaction between the sub system 1, sub system 2, sub system 3.
 
 ### Sub system 3
 
-| |Sub system 1|Sub system 2|Sub system 4|
-|-|------------|------------|------------|
-|Energy interaction|Yes|Yes|Yes|
-|Data interaction|No|Yes|Yes|
-|Material interaction|Yes|No|No|
-|Spatial interaction|Yes|Yes|Yes|
+| |Sub system 1|Sub system 2|
+|-|------------|------------|
+|Energy interaction|Yes|Yes|
+|Data interaction|No|Yes|
+|Material interaction|Yes|No|
+|Spatial interaction|Yes|Yes|
 
 ###  Explanation :
-When the Shoe is dusted, it undergoes the next process of polishing. Therefore this shows there is energy interaction between Wax storing unit and shoe polishing unit. Based on the data of wax storing unit, the machine polishes the shoe. As the material stored is used in polishing the shoe, there is material interaction between Wax storing unit and shoe polishing unit.  There is spatial interaction between the sub system 1, sub system 2, sub system 3, sub system 4.
+When the Shoe is dusted, it undergoes the next process of polishing. Therefore this shows there is energy interaction between Wax storing unit and shoe polishing unit. Based on the data of wax storing unit, the machine polishes the shoe. As the material stored is used in polishing the shoe, there is material interaction between Wax storing unit and shoe polishing unit.  There is spatial interaction between the sub system 1, sub system 2, sub system 3.
 
-### Sub system 4
 
-| |Sub system 1|Sub system 2| Sub system 3|
-|-|------------|------------|-------------|
-|Energy interaction|No|No|No|
-|Data interaction|Yes|No|No|
-|Material interaction|No|No|No|
-|Spatial interaction|Yes|Yes|Yes|
-
-### Explanation :
-There is data interaction between wax storing unit and dusting unit as after dusting the wax application is done.  There is spatial interaction between the sub system 1, sub system 2, sub system 3, sub system 4.
 
 
 
