@@ -6,7 +6,7 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 |------|-------|
 |power supply(Electricity)|Mechanical Work|
 |Materials(Dusty and muddy shoe)  |Polished shoe |
-| Data(scanning data) |Act according to data|
+| Data(bluetooth control) |Act according to data|
 
 ## Black Box representation of the mode
 
@@ -20,9 +20,8 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 ## List of functions of the system.
 |Functions|
 |---------|
-|1. The machine should clean and polish the shoe.|
-|2. It should scan the registered key.|
-|3. It should notify the user after polishing the shoe.|
+|1. The machine should clean the shoe.|
+|2. It should start polishing the shoe according to the orders given in MIT app.|
 
 ![](https://user-images.githubusercontent.com/47130867/52966998-bab1ba00-33ce-11e9-80a3-25d9b7b129f1.jpeg)
 
@@ -36,10 +35,9 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 ## Alternative means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|
 |---------|------|------|------|
-|1.  application of wax.|spray.|sponge.|brush.|
-|2.  clean the shoe before polishing.|brush.|wiping method.|vacuum section.|
-|3.  Show indication after polishing the shoe.|Beep sound.|Vibration.|Blinking light.|
-|4.  sense the presence of the shoe and start the process.|Sensor|Button at the place where shoe will be kept|Sound|
+|1. Clean the shoe before polishing.|brush.|wiping method.|vacuum section.|
+|2. Application of shoe shiner.|spray.|sponge.|brush.|
+|3. Mean of communication.|bluetooth.|Wi-fi.|NFC.|
 ## concept 1
 
 ![](https://user-images.githubusercontent.com/47130867/53016994-fbfca500-3474-11e9-938d-1b50aeeecdb7.PNG)
