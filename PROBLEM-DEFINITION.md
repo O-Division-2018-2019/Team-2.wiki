@@ -10,13 +10,10 @@
 |2|What should be size of the machine?|The machine should be compact enough to fit in a smaller area|objective|
 |3|What kind of shoes are to be polished?|leather |constraint|
 |4|Which color do you  prefer|black and brown|constraint|
-|5|What other features are expected?| play music while polishing or display digitalized time on the top|function|
-|6|What is the time limit to manufacture a machine?|3 months |constraint|
-|7|How much time should the machine take to polish a single shoe?|5 minutes|constraint|
-|8|Do you want the machine to notify after the polishing?|yes|function|
-|9|Do you want the machine to show some signals when the wax is over?|Yes|objective|
-|10|How many shoes should get polished at a time?|1|constraint|
-|11|Based on what signals should the machine start polishing the shoe?|By identifying the registered fingerprints| Objective|
+|5|What is the time limit to manufacture a machine?|3 months |constraint|
+|6|How much time should the machine take to polish a single shoe?|5 minutes|constraint|
+|7|On what should the machine start polishing the shoe?|Bluetooth signal|objective|
+|8|How many shoes should get polished at a time?|1|constraint|
 |12|What should be the weight of the machine?|5kg|Constraint|
 |13|Should the machine clean the dust before polishing?|Yes|Function|
 
@@ -75,18 +72,16 @@ Design an automatic shoe polishing machine that must be user friendly, portable 
 
 ### Problem definition version 1.2
 
-Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use.Cost of the machine should not exceed Rs.5000. The machine should be manufactured whithin 3 months. It should polish the shoe within 5 minutes. The machine should not exceed the weight of 5kg. 
+Design an automatic shoe polishing machine that must be user friendly, portable and should be safe to use.Cost of the machine should not exceed Rs.5000. The machine should be manufactured within 3 months. It should polish the shoe within 5 minutes. The machine should not exceed the weight of 5 kg. 
 
 ### 1.4 Establish function 
-1. The machine should clean and polish the shoe
-1. The machine should scan the registered key.
-1. It displays digitilized time.
-1. It should notify after polishing the shoe.
+1. The machine should be able to clean the shoe.
+1. The machine should be able to polish black and brown leather shoe.
 
-### problem definition version 1.3
+### Problem Definition Version 1.3
 
 
-Design a system which can clean and polish the shoe of any size within 5 minutes.The machine should not exceed the weight of 5kg.The cost of the machine should be within Rs.5000. The wax supplied for polishing the shoe should be black in color. The machine should play music and display time in digital. The machine should notify after the completion of the task. The machine should have power backup.
+Design a system which can clean and polish the shoe of any size within 5 minutes.The machine should not exceed the weight of 5 kg. The cost of the machine should be within Rs.5000. The machine should be manufactured within 3 months. The machine should be able to polish black and brown leather shoe. The machine works on bluetooth module which is controlled by MIT app.  
 
 
 
