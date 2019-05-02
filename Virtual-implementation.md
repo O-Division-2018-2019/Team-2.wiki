@@ -9,3 +9,5 @@
 ![](https://user-images.githubusercontent.com/47130867/57066324-85d4b400-6ce9-11e9-8c0c-4f70394ed389.png)
 
 ## BOM of full materials
+![](https://user-images.githubusercontent.com/47130867/57068007-2331e700-6cee-11e9-81de-6baf71d5d17f.jpeg )
+
