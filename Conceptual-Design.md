@@ -10,7 +10,7 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 
 ## Black Box representation of the mode
 
-![](https://user-images.githubusercontent.com/47130841/52999051-d35fb580-344a-11e9-9ac2-ad43531fd22a.PNG)
+
 
 
 
