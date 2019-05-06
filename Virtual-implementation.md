@@ -1,3 +1,4 @@
+### Circuit Diagram of Polishing Unit
 ![](https://user-images.githubusercontent.com/47130846/57213780-7b762b00-7005-11e9-8471-d4afe9206946.png)
 
 # Virtual integration.
