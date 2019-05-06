@@ -4,13 +4,13 @@
 ![](https://user-images.githubusercontent.com/47130846/57214574-035d3480-7008-11e9-9269-c7b1f40b9060.png)
 
 # Virtual integration.
-## image of assembly of entire system
+## Image of assembly of entire system
 ![](https://user-images.githubusercontent.com/47130867/57065306-a3ece500-6ce6-11e9-94e8-f1b65ec30a8d.PNG)
 
-## flowchart of complete model
+## Flowchart of complete model
 ![](https://user-images.githubusercontent.com/47130867/57065462-21b0f080-6ce7-11e9-8060-3a3f45fd4cce.png)
 
-## circuit diagram
+## Circuit diagram of entire system
 ![](https://user-images.githubusercontent.com/47130846/57231977-4c79ac80-7039-11e9-9504-f86c132ab600.png)
 
 
