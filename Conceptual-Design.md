@@ -26,7 +26,7 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 
 ## Glass box representation of model in terms of requirements with respect to user actions.
 
-![](![drawing2](https://user-images.githubusercontent.com/47130841/57245587-dc7b1e80-7058-11e9-9a09-dcc9c13f4f15.png))
+![](![drawing2](https://user-images.githubusercontent.com/47130841/57245780-4e536800-7059-11e9-81ba-a476c4a6709e.png))
 
 
 
