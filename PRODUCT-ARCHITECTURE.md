@@ -53,46 +53,45 @@
 
 |SI.No|Sub System Name|
 |-----|---------------|
-|1|Shoe polishing Unit|
-|2|Dusting unit|
-|3|Bluetooth module|
+|1|Dusting Unit|
+|2|Bluetooth Module|
+|3|Shoe polishing unit|
 
 ### Subsystem 1
 
 | |Sub system 2|Sub system 3|
 |-|------------|------------|
-|Energy interaction |Yes|Yes|
-|Data interaction |No|Yes|
-|Material interaction|No|Yes|
-|Spatial interaction|Yes|Yes|
+|Energy interaction |No|No|
+|Data interaction |No|No|
+|Material interaction|No|No|
+|Spatial interaction|No|No|
 
 ### Explanation : 
-There is energy interaction between Wax storing unit and dusting unit. Energy is transmitted to shoe polishing unit because after working of the wax storing unit the shoe polishing unit starts working. There is data interaction between wax storing unit and shoe polishing unit, as the data is sent to the shoe polishing unit to polish the shoe after the wax is applied. The wax is applied to shoe, the shoe is polished in subsystem 3 so there is material interaction between wax storing unit and and the shoe polishing unit. There is spatial interaction between the sub system 1 and subsystem 2 as well as sub system 1 and sub system 3.
+In our shoe polishing machine, dusting unit is kept separate. Therefore, no subsystems are linked with dusting unit.
 
 ### Subsystem 2
 
 |  |Sub system 1|Sub system 3|
 |--|------------|------------|
-|Energy interaction|Yes|Yes|
+|Energy interaction|No|Yes|
 |Data interaction|No|Yes|
 |Material interaction|No|No|
-|Spatial interaction|Yes|Yes|
+|Spatial interaction|No|Yes|
 
 ### Explanation : 
-The wax is applied to the shoe after dusting so there is energy interaction between the subsystem 2 and sub system 1. After dusting the shoe it is polished in the sub system 3 so the energy is transferred between the sub system 2 and sub system 3. The data interaction is present between the sub system 3 and sub system 1. There is spatial interaction between the sub system 1, sub system 2, sub system 3.
+As dusting unit is nowhere linked with bluetooth module, there is no energy, data, material or spatial interaction between subsystem 2 and subsystem 1.
 
 ### Sub system 3
 
 | |Sub system 1|Sub system 2|
 |-|------------|------------|
-|Energy interaction|Yes|Yes|
+|Energy interaction|No|Yes|
 |Data interaction|No|Yes|
-|Material interaction|Yes|No|
+|Material interaction|No|No|
 |Spatial interaction|Yes|Yes|
 
 ###  Explanation :
-When the Shoe is dusted, it undergoes the next process of polishing. Therefore this shows there is energy interaction between Wax storing unit and shoe polishing unit. Based on the data of wax storing unit, the machine polishes the shoe. As the material stored is used in polishing the shoe, there is material interaction between Wax storing unit and shoe polishing unit.  There is spatial interaction between the sub system 1, sub system 2, sub system 3.
-
+Subsystem 3 i.e shoe polishing unit has spatial interaction with both subsystem 1 and subsystem 2 as it is placed on the same foam board. As the polishing unit begins only when signals are obtained from subsystem 2, we can say there is data interaction among them. 
 
 
 
