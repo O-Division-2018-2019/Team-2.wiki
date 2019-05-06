@@ -1,3 +1,6 @@
+https://user-images.githubusercontent.com/47130846/57213780-7b762b00-7005-11e9-8471-d4afe9206946.png
+
+
 # Virtual integration.
 ## image of assembly of entire system
 ![](https://user-images.githubusercontent.com/47130867/57065306-a3ece500-6ce6-11e9-94e8-f1b65ec30a8d.PNG)
