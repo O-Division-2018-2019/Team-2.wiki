@@ -22,7 +22,7 @@ Design a system which can clean and polish leather shoes within 5 minutes. The m
 |1. The machine should clean the shoe.|
 |2. It should start polishing the shoe according to the orders given in MIT app.|
 
-![](https://user-images.githubusercontent.com/47130867/52966998-bab1ba00-33ce-11e9-80a3-25d9b7b129f1.jpeg)
+![drawing](https://user-images.githubusercontent.com/47130841/57235110-c44ad580-703f-11e9-8caa-95a8f2e9cefd.png)
 
 ## Glass box representation of model in terms of requirements with respect to user actions.
 
