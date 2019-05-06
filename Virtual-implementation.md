@@ -11,6 +11,7 @@
 ![](https://user-images.githubusercontent.com/47130867/57065462-21b0f080-6ce7-11e9-8060-3a3f45fd4cce.png)
 
 ## circuit diagram
+![](https://user-images.githubusercontent.com/47130846/57231977-4c79ac80-7039-11e9-9504-f86c132ab600.png)
 ![](https://user-images.githubusercontent.com/47130867/57066324-85d4b400-6ce9-11e9-8c0c-4f70394ed389.png)
 
 ## BOM of full materials
