@@ -5,7 +5,7 @@ Bluetooth Module
 
 ## fabrication plan.
 
-no fabrication processes needed as bluetooth module itself if fabricated 
+no fabrication processes needed as bluetooth module itself is fabricated 
 
 ## interaction aspect details.
 |  |Sub system 1|Sub system 3|
