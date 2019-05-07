@@ -23,4 +23,4 @@ no fabrication processes needed as bluetooth module itself is fabricated
  
 # Built subsystem photo
 
-![download](https://user-images.githubusercontent.com/43873177/57314350-1b6bab80-710f-11e9-8306-a4efa2c014ab.jpg)
+![blue](https://user-images.githubusercontent.com/43873177/57330368-68fa0f80-7133-11e9-872f-cb2f4844ead1.jpg)
