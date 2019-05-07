@@ -1,9 +1,11 @@
 ## Building phase.
 
 ## Sub system name.
-### Bluetooth Module
+Bluetooth Module
 
 ## fabrication plan.
+
+no fabrication processes needed as bluetooth module itself if fabricated 
 
 ## interaction aspect details.
 |  |Sub system 1|Sub system 3|
@@ -20,4 +22,5 @@
 
  
 # Built subsystem photo
-![](![download](https://user-images.githubusercontent.com/43873177/57314159-b87a1480-710e-11e9-8fc8-fe797f410147.jpg))
+
+![download](https://user-images.githubusercontent.com/43873177/57314350-1b6bab80-710f-11e9-8306-a4efa2c014ab.jpg)
