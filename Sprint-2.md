@@ -1,7 +1,7 @@
 ## Building phase.
 
 ## Sub system name.
-### Dusting unit
+* Dusting unit
 
 
 ## Fabrication plan.
