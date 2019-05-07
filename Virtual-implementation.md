@@ -1,6 +1,6 @@
 ### Circuit Diagram of polishing unit
 ![](https://user-images.githubusercontent.com/47130846/57213780-7b762b00-7005-11e9-8471-d4afe9206946.png)
-### Circuit Diagram 
+### Circuit Diagram of bluetooth module
 ![](https://user-images.githubusercontent.com/47130846/57214574-035d3480-7008-11e9-9269-c7b1f40b9060.png)
 
 # Virtual integration.
