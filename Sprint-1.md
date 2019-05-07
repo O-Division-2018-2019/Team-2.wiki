@@ -8,7 +8,7 @@
 
 ## program.
 
-void setup() {
+|void setup() {
 Serial.begin(9600);
 pinMode(5,OUTPUT);
 pinMode(6,OUTPUT);
@@ -36,7 +36,6 @@ void loop() {
  digitalWrite(8,LOW);
  
 
-}
-
+}|
 
 ![](https://user-images.githubusercontent.com/47130846/57276293-c142fa00-70be-11e9-9bf4-306886d60725.jpg)
