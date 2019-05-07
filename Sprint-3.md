@@ -12,7 +12,7 @@
 # Interaction aspect details.
 1. Data interaction- Bot is controlled by bluetooth module.
 1. Energy interaction- energy to the bot is given by 12V adaptor.
-1. spatial interaction-
+1. spatial interaction-The linkages of DC motor and the links are connected with the help of washers nuts and bolts.
 
 # program.
 * 1. void setup() {
