@@ -1,4 +1,3 @@
-# Building phase 
 
 # sub system name 
 - Polishing unit
