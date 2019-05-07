@@ -15,87 +15,87 @@
 1. spatial interaction-
 
 # program.
-1. void setup() {
-1. Serial.begin(9600);
-1. pinMode(5,OUTPUT);
-1. pinMode(6,OUTPUT);
-1. pinMode(7,OUTPUT);
-1. pinMode(8,OUTPUT);
-1. pinMode(11,OUTPUT);
-1. pinMode(12,OUTPUT);
-1. }
+* 1. void setup() {
+* 1. Serial.begin(9600);
+* 1. pinMode(5,OUTPUT);
+* 1. pinMode(6,OUTPUT);
+* 1. pinMode(7,OUTPUT);
+* 1. pinMode(8,OUTPUT);
+* 1. pinMode(11,OUTPUT);
+* 1. pinMode(12,OUTPUT);
+* 1. }
 
-1. void loop() {
-1. char data;
-1.   data=Serial.read(); 
-1.   if(data=='1')
-1.  {digitalWrite(5,HIGH);
-1.  digitalWrite(6,LOW);
-1.  digitalWrite(11,LOW);
-1.  digitalWrite(12,HIGH);
-1.  delay(250);
-1.  digitalWrite(5,LOW);
-1.  digitalWrite(6,HIGH);
-1.  digitalWrite(11,HIGH);
-1.  digitalWrite(12,LOW);
-1.  delay(250);
-1.  digitalWrite(7,LOW);
-1.  digitalWrite(8,HIGH);
-1.  }
-1.  
-1.  else if(data=='2')
-1.  {
-1.   digitalWrite(5,LOW);
-1.  digitalWrite(6,LOW);
-1.  digitalWrite(11,LOW);
-1.  digitalWrite(12,LOW); 
-1.  delay(250);
-1.  digitalWrite(5,LOW);
-1.  digitalWrite(6,LOW);
-1.  digitalWrite(11,LOW);
-1.  digitalWrite(12,LOW);
-1.  delay(250);
-1.  digitalWrite(7,HIGH);
-1.  digitalWrite(8,HIGH);
-1.  }
-1.  else if(data=='3')
-1.  {
-1.   digitalWrite(11,HIGH);
-1.   digitalWrite(12,LOW);
-1.   delay(250);
-1.   digitalWrite(11,LOW);
-1.   digitalWrite(12,HIGH);
-1.   delay(250);
-1.  }
-1.  else if(data=='4')
-1.  {
-1.   digitalWrite(5,HIGH);
-1.   digitalWrite(6,LOW);
-1.   delay(250);
-1.   digitalWrite(5,LOW);
-1.   digitalWrite(6,HIGH);
-1.   delay(250);
-1.  }
-1.  else if(data=='5')
-1.  {
-1.   digitalWrite(7,HIGH);
-1.   digitalWrite(8,LOW);
-1.   }
-1.   else if(data=='6')
-1.   {digitalWrite(5,HIGH);
-1.  digitalWrite(6,LOW);
-1.  digitalWrite(11,LOW);
-1.  digitalWrite(12,HIGH);
-1.  delay(220);
-1.  digitalWrite(5,LOW);
-1.  digitalWrite(6,HIGH);
-1.  digitalWrite(11,HIGH);
-1.  digitalWrite(12,LOW);
-1.  delay(220);
-1.  digitalWrite(7,LOW);
-1.  digitalWrite(8,HIGH);
-1.   }
-1. }
+* 1. void loop() {
+* 1. char data;
+* 1.   data=Serial.read(); 
+* 1.   if(data=='1')
+* 1.  {digitalWrite(5,HIGH);
+* 1.  digitalWrite(6,LOW);
+* 1.  digitalWrite(11,LOW);
+* 1.  digitalWrite(12,HIGH);
+* 1.  delay(250);
+* 1.  digitalWrite(5,LOW);
+* 1.  digitalWrite(6,HIGH);
+* 1.  digitalWrite(11,HIGH);
+* 1.  digitalWrite(12,LOW);
+* 1.  delay(250);
+* 1.  digitalWrite(7,LOW);
+* 1.  digitalWrite(8,HIGH);
+* 1.  }
+* 1.  
+* 1.  else if(data=='2')
+* 1.  {
+* 1.   digitalWrite(5,LOW);
+* 1.  digitalWrite(6,LOW);
+* 1.  digitalWrite(11,LOW);
+* 1.  digitalWrite(12,LOW); 
+* 1.  delay(250);
+* 1.  digitalWrite(5,LOW);
+* 1.  digitalWrite(6,LOW);
+* 1.  digitalWrite(11,LOW);
+* 1.  digitalWrite(12,LOW);
+* 1.  delay(250);
+* 1.  digitalWrite(7,HIGH);
+* 1.  digitalWrite(8,HIGH);
+* 1.  }
+* 1.  else if(data=='3')
+* 1.  {
+* 1.   digitalWrite(11,HIGH);
+* 1.   digitalWrite(12,LOW);
+* 1.   delay(250);
+* 1.   digitalWrite(11,LOW);
+* 1.   digitalWrite(12,HIGH);
+* 1.   delay(250);
+* 1.  }
+* 1.  else if(data=='4')
+* 1.  {
+* 1.   digitalWrite(5,HIGH);
+* 1.   digitalWrite(6,LOW);
+* 1.   delay(250);
+* 1.   digitalWrite(5,LOW);
+* 1.   digitalWrite(6,HIGH);
+* 1.   delay(250);
+* 1.  }
+* 1.  else if(data=='5')
+* 1.  {
+* 1.   digitalWrite(7,HIGH);
+* 1.   digitalWrite(8,LOW);
+* 1.   }
+* 1.   else if(data=='6')
+* 1.   {digitalWrite(5,HIGH);
+* 1.  digitalWrite(6,LOW);
+* 1.  digitalWrite(11,LOW);
+* 1.  digitalWrite(12,HIGH);
+* 1.  delay(220);
+* 1.  digitalWrite(5,LOW);
+* 1.  digitalWrite(6,HIGH);
+* 1.  digitalWrite(11,HIGH);
+* 1.  digitalWrite(12,LOW);
+* 1.  delay(220);
+* 1.  digitalWrite(7,LOW);
+* 1.  digitalWrite(8,HIGH);
+* 1.   }
+* 1. }
  
 
 
