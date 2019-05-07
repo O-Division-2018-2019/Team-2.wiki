@@ -15,9 +15,9 @@ pinMode(5,OUTPUT);
 
 pinMode(6,OUTPUT);
 
-# pinMode(7,OUTPUT);
+pinMode(7,OUTPUT);
 
-# pinMode(8,OUTPUT);
+pinMode(8,OUTPUT);
 
 pinMode(11,OUTPUT);
 
