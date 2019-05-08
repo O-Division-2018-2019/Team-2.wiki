@@ -63,3 +63,8 @@ This subsystem doesn't have any flowchart.
 ## BOM 
 ![](https://user-images.githubusercontent.com/47130867/57068007-2331e700-6cee-11e9-81de-6baf71d5d17f.jpeg )
 ![](https://user-images.githubusercontent.com/47130867/57068006-2331e700-6cee-11e9-9fbc-63213808893d.jpeg)
+
+## CIRCUIT DIAGRAM
+![Screenshot (10)](https://user-images.githubusercontent.com/47130841/57247864-9032dd00-705e-11e9-8992-57374d6e5941.png)
+
+## FLOWCHART
