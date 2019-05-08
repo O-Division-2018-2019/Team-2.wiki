@@ -54,7 +54,7 @@ This subsystem doesn't have any circuit diagram.
 This subsystem doesn't have any flowchart.
 
 2. ### Bluetooth Module
-![Screenshot (16)](https://user-images.githubusercontent.com/43873177/57328364-dd7e7f80-712e-11e9-891b-e416ff5e2b86.png))
+![Screenshot (16)](https://user-images.githubusercontent.com/43873177/57328364-dd7e7f80-712e-11e9-891b-e416ff5e2b86.png)
 
 3. ### Polishing Unit
 ![](https://user-images.githubusercontent.com/47130867/57065462-21b0f080-6ce7-11e9-8060-3a3f45fd4cce.png)
@@ -68,3 +68,4 @@ This subsystem doesn't have any flowchart.
 ![Screenshot (10)](https://user-images.githubusercontent.com/47130841/57247864-9032dd00-705e-11e9-8992-57374d6e5941.png)
 
 ## FLOWCHART
+![WhatsApp Image 2019-05-07 at 11 32 58 PM](https://user-images.githubusercontent.com/47130841/57342818-53e6a600-715e-11e9-86b9-cc312fa9918e.jpeg)
