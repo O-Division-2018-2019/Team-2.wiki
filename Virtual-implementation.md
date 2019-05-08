@@ -6,3 +6,4 @@
 This subsystem doesn't have any 3D model.
 
 1. ### Polishing Unit
+ ![](https://user-images.githubusercontent.com/47130867/57065306-a3ece500-6ce6-11e9-94e8-f1b65ec30a8d.PNG))
