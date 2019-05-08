@@ -10,8 +10,8 @@
 ## Flowchart of complete model
 ![](https://user-images.githubusercontent.com/47130867/57065462-21b0f080-6ce7-11e9-8060-3a3f45fd4cce.png)
 
-##Flow Chart Of Bluetooth
-![]( ![Screenshot (16)](https://user-images.githubusercontent.com/43873177/57328364-dd7e7f80-712e-11e9-891b-e416ff5e2b86.png))
+## Flow Chart Of Bluetooth
+ ![Screenshot (16)](https://user-images.githubusercontent.com/43873177/57328364-dd7e7f80-712e-11e9-891b-e416ff5e2b86.png))
 
 ## Circuit diagram of entire system
 ![Screenshot (10)](https://user-images.githubusercontent.com/47130841/57247864-9032dd00-705e-11e9-8992-57374d6e5941.png)
