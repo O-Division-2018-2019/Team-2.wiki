@@ -58,3 +58,8 @@ This subsystem doesn't have any flowchart.
 
 3. ### Polishing Unit
 ![](https://user-images.githubusercontent.com/47130867/57065462-21b0f080-6ce7-11e9-8060-3a3f45fd4cce.png)
+
+# VIRTUAL INTEGRATION
+## BOM 
+![](https://user-images.githubusercontent.com/47130867/57068007-2331e700-6cee-11e9-81de-6baf71d5d17f.jpeg )
+![](https://user-images.githubusercontent.com/47130867/57068006-2331e700-6cee-11e9-9fbc-63213808893d.jpeg)
