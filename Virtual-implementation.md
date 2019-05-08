@@ -16,13 +16,13 @@ This subsystem doesn't have any 3D model.
 |2|Aluminium angles|2, 15cm each|-|
 |3|Nuts and bolts|4|-|
 
-2.### Bluetooth Module
+2. ### Bluetooth Module
 |Sl.no| Name of component|Quantity|Price|
 |-----|------------------|--------|-----|
 |1|Arduino|1|Rs.900|
 |2|Bluetooth|1|Rs.250|
 
-3.### Polishing Unit
+3. ### Polishing Unit
 |Sl.no| Name of component|Quantity|Price|
 |-----|------------------|--------|-----|
 |1|Shoe shiners|3|Rs.225|
@@ -40,11 +40,11 @@ This subsystem doesn't have any 3D model.
 |13|Acrylic sheet|45cm*14cm|-|
  
 ## CIRCUIT DIAGRAMS OF SUBSYSTEMS
-1.### Dusting Unit
+1. ### Dusting Unit
 This subsystem doesn't have any circuit diagram.
 
-2.### Bluetooth Module
+2. ### Bluetooth Module
 ![](https://user-images.githubusercontent.com/47130846/57214574-035d3480-7008-11e9-9269-c7b1f40b9060.png)
 
-3.### Polishing Unit
+3. ### Polishing Unit
 ![](https://user-images.githubusercontent.com/47130846/57213780-7b762b00-7005-11e9-8471-d4afe9206946.png)
