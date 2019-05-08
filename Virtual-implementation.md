@@ -10,4 +10,41 @@ This subsystem doesn't have any 3D model.
 
 ## BOM OF SUBSYSTEMS.
 1. ### Dusting Unit
-|Sl. No.|
+|Sl.no| Name of component|Quantity|Price|
+|-----|------------------|--------|-----|
+|1|Brushes|2|Rs.140|
+|2|Aluminium angles|2, 15cm each|-|
+|3|Nuts and bolts|4|-|
+
+2.### Bluetooth Module
+|Sl.no| Name of component|Quantity|Price|
+|-----|------------------|--------|-----|
+|1|Arduino|1|Rs.900|
+|2|Bluetooth|1|Rs.250|
+
+3.### Polishing Unit
+|Sl.no| Name of component|Quantity|Price|
+|-----|------------------|--------|-----|
+|1|Shoe shiners|3|Rs.225|
+|2|Aluminium Links|12|-|
+|3|Aluminium C-channels|2|-|
+|4|Dc motors|3|Rs.450|
+|5|2 channel Relays|3|Rs.300|
+|6|Breadboard|1|Rs.50|
+|7|Nuts and bolts|30|-|
+|8|Arduino mega 2560|1|Rs.950|
+|9|Male to female wires|30|-|
+|10|Arduino cable|1|Rs.50|
+|11|Adapter|1|Rs.50|
+|12|Aluminium angles|6|-|
+|13|Acrylic sheet|45cm*14cm|-|
+ 
+## CIRCUIT DIAGRAMS OF SUBSYSTEMS
+1.### Dusting Unit
+This subsystem doesn't have any circuit diagram.
+
+2.### Bluetooth Module
+![](https://user-images.githubusercontent.com/47130846/57214574-035d3480-7008-11e9-9269-c7b1f40b9060.png)
+
+3.### Polishing Unit
+![](https://user-images.githubusercontent.com/47130846/57213780-7b762b00-7005-11e9-8471-d4afe9206946.png)
